@@ -1,4 +1,4 @@
-import customtkinter as ctk
+import streamlit as st
 from tkinter import colorchooser
 import numpy as np
 import matplotlib.pyplot as plt
